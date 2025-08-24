@@ -1,0 +1,221 @@
+/* - Spacing system (px):
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+- Font sizes (px):
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98 */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  line-height: 1;
+  font-weight: 400;
+  color: #555;
+  overflow-x: hidden;
+}
+
+/***************************/
+/*GENERAL REUSABLE COMPONENTS*/
+/***************************/
+
+.container {
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  column-gap: 6.4rem;
+  row-gap: 9.6rem;
+}
+
+.grid--checkbox {
+  display: grid;
+  column-gap: 0.8rem;
+  row-gap: 3.2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid--2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid--5-cols {
+  grid-template-columns: repeat(5, 1fr);
+}
+.grid--6-cols {
+  grid-template-columns: repeat(6, 1fr);
+}
+.grid--7-cols {
+  grid-template-columns: repeat(7, 1fr);
+}
+.grid--8-cols {
+  grid-template-columns: repeat(9, 1fr);
+}
+.grid--9-cols {
+  grid-template-columns: repeat(9, 1fr);
+}
+.grid--10-cols {
+  grid-template-columns: repeat(10, 1fr);
+}
+
+.heading-primary,
+.heading-secondary,
+.heading-tertiary {
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -0.5px;
+}
+
+.heading-primary {
+  font-size: 5.2rem;
+  line-height: 1.05;
+  margin-bottom: 3.2rem;
+}
+
+.heading-secondary {
+  font-size: 4.4rem;
+  line-height: 1.2;
+  margin-bottom: 9.6rem;
+}
+
+.heading-tertiary {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 3.2rem;
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s;
+}
+
+.btn--full:link,
+.btn--full:visited {
+  background-color: #ff5252;
+  color: #fff;
+}
+
+.btn--full:hover,
+.btn--full:active {
+  background-color: #cc4242;
+}
+
+.btn--outline:link,
+.btn-outline:visited {
+  background-color: #fff;
+  color: #555;
+}
+
+.btn--outline:hover,
+.btn--outline:active {
+  background-color: #ffdcdc;
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+.btn--form {
+  background-color: #ff5252;
+  color: #ffdcdc;
+  align-self: end;
+  padding: 1.2rem;
+}
+
+.btn--form:hover {
+  background-color: #fff;
+  color: #555;
+}
+
+.btn--send,
+.btn--send:link,
+.btn--send:visited {
+  justify-self: center;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s;
+}
+
+.btn--send:hover,
+.btn--send:active {
+  background-color: #cc4242;
+  color: #fff;
+}
+
+.btn--send-center {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+}
+
+.heading-form {
+  justify-self: center;
+}
+
+.grid--checkbox label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  column-gap: 2.4rem;
+  row-gap: 1.2rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.grid--checkbox input[type="checkbox"] {
+  height: 3.2rem;
+  width: 3.2rem;
+  accent-color: #cc4242;
+}
+
+.checkbox-form {
+  background-color: #ffdcdc;
+  padding: 4.8rem;
+  border-radius: 10px;
+  margin-bottom: 2.4rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/*HELPER-SETTING CLASSED*/
+
+.margin-right-sm {
+  margin-right: 1.6rem !important;
+}
+
+.grid--center-v {
+  justify-content: center;
+}

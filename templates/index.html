@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dishco &mdash; Discover Your Next Favorite Meal!</title>
+
+    <link rel="stylesheet" href="../static/general.css" />
+    <link rel="stylesheet" href="../static/style.css" />
+    <link rel="icon" href="../static/img/Logo/dishco-web-logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='general.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href=""
+          ><img
+            class="logo-img"
+            src="../static/img/logo/dishco-logo.png"
+            alt="dishco-logo"
+        /></a>
+      </div>
+      <div class="main-nav">
+        <li><a href="#" class="main-nav-link">Home</a></li>
+        <li>
+          <a href="#" class="main-nav-link nav-cta">Try for free</a>
+        </li>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-hero">
+        <div class="hero">
+          <div class="hero-text-box">
+            <h1>
+              <div class="heading-primary">Discover meals you'll love.</div>
+            </h1>
+            <p class="hero-description">
+              Get personalized dish recommendations and explore new flavors
+              every day!
+            </p>
+
+            <a href="#" class="btn btn--full margin-right-sm">Get started</a>
+
+            <a href="#" class="btn btn--outline">Learn more &darr;</a>
+          </div>
+          <div class="hero-img-box">
+            <img
+              src="../static/img/Hero/hero.jpeg"
+              alt="woman enjoying food"
+              class="hero-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cta">
+        <div class="container">
+          <div class="cta">
+            <div class="cta-text-box">
+              <h2 class="heading-secondary">Try for free</h2>
+              <p class="cta-text">
+                Personalized meal recommendations for every craving. Explore,
+                enjoy, repeat!
+              </p>
+
+              <form action="#" class="cta-form">
+                <div>
+                  <label for="full-name"> Full name </label>
+                  <input
+                    id="full-name"
+                    type="text"
+                    placeholder="John Smith"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="email"> Full name </label>
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="me@example.com"
+                    required
+                  />
+                </div>
+                <button class="btn btn--form">Sign up now</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-recommendation">
+        <div class="recommendation">
+          <div class="">
+            <h1 class="heading-secondary heading-form">
+              Choose your favorites
+            </h1>
+          </div>
+          <form
+            action="/form"
+            method="post"
+            class="checkbox-form grid--checkbox grid--5-cols"
+          >
+            <label
+              ><input type="checkbox" name="meals[]" value="Pizza Margherita" />
+              Pizza Margherita</label
+            >
+            <label
+              ><input
+                type="checkbox"
+                name="meals[]"
+                value="Spaghetti Carbonara"
+              />
+              Spaghetti Carbonara</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Lasagna" />
+              Lasagna</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Sushi" />
+              Sushi</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Ramen" />
+              Ramen</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Pad Thai" /> Pad
+              Thai</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Dim Sum" /> Dim
+              Sum</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Peking Duck" />
+              Peking Duck</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Ceviche" />
+              Ceviche</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Tacos" />
+              Tacos</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Burrito" />
+              Burrito</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Enchiladas" />
+              Enchiladas</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Paella" />
+              Paella</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Gazpacho" />
+              Gazpacho</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Tapas" />
+              Tapas</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Croissant" />
+              Croissant</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Ratatouille" />
+              Ratatouille</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Bouillabaisse" />
+              Bouillabaisse</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Fish and Chips" />
+              Fish and Chips</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Shepherd's Pie" />
+              Shepherd's Pie</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Beef Wellington" />
+              Beef Wellington</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Clam Chowder" />
+              Clam Chowder</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Lobster Roll" />
+              Lobster Roll</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Cheeseburger" />
+              Cheeseburger</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Hot Dog" /> Hot
+              Dog</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Fajitas" />
+              Fajitas</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Pho" /> Pho</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Banh Mi" /> Banh
+              Mi</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Spring Rolls" />
+              Spring Rolls</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Kimchi" />
+              Kimchi</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Bibimbap" />
+              Bibimbap</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Tandoori Chicken" />
+              Tandoori Chicken</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Butter Chicken" />
+              Butter Chicken</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Biryani" />
+              Biryani</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Falafel" />
+              Falafel</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Hummus" />
+              Hummus</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Shawarma" />
+              Shawarma</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Kebab" />
+              Kebab</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Greek Salad" />
+              Greek Salad</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Moussaka" />
+              Moussaka</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Baklava" />
+              Baklava</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Gelato" />
+              Gelato</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Tiramisu" />
+              Tiramisu</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Crème Brûlée" />
+              Crème Brûlée</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Macarons" />
+              Macarons</label
+            >
+
+            <label
+              ><input
+                type="checkbox"
+                name="meals[]"
+                value="Paella Valenciana"
+              />
+              Paella Valenciana</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Miso Soup" /> Miso
+              Soup</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Gnocchi" />
+              Gnocchi</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Peking Ravioli" />
+              Peking Ravioli</label
+            >
+            <label
+              ><input type="checkbox" name="meals[]" value="Chicken Parmesan" />
+              Chicken Parmesan</label
+            >
+
+            <div class="btn--send-center">
+              <input class="btn--send" type="submit" value="Send" />
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

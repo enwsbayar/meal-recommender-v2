@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dishco</title>
+
+    <link rel="stylesheet" href="../static/general.css" />
+    <link rel="stylesheet" href="../static/result.css" />
+    <link rel="icon" href="../static/img/Logo/dishco-web-logo.png" />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='general.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='result.css') }}"
+    />
+  </head>
+  <body>
+    <section>
+      <h1>RECOMMENDATIONS</h1>
+      <ul>
+        {% for meal in meals %}
+        <li>{{ meal }}</li>
+        {% endfor %}
+      </ul>
+      <a href="/" class="btn--back">Back</a>
+    </section>
+  </body>
+</html>
